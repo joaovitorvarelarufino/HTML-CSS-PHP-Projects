@@ -1,0 +1,251 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 249, 240);
+    overflow: hidden;
+}
+section{
+    display: flex;
+}
+.tabela11{
+    color: aqua;
+}
+.left{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(235, 180, 2, 0.884),rgb(255, 235, 146), rgba(235, 180, 2, 0.884));
+    background-size: 300% 100%;
+    animation-name: back;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-delay: 2s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+}
+@keyframes back{
+    0%{
+        background-position-x: 0% ;
+    }
+    100%{
+        background-position-x: 100%;
+    }
+}
+
+.left h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.left h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+.left img{
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    box-shadow: 0px 0px 43px 30px rgba(0,0,0,0.1);
+}
+.left a{
+    height: 50px;
+    border-radius: 20px;
+    border-color: rgba(255, 255, 255, 0.884);
+    border-width: 2px;
+    text-decoration: none;
+    text-align: center;
+    border-style: solid;
+    color: rgba(255, 255, 255, 0.884);
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    line-height: 45px;
+    padding: 13px;
+}
+.left a:hover{
+    transition: .2s;
+    color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+}
+.right{
+    display: flex;
+    flex-direction: column;
+}
+.right form{
+    width: 700px;
+    height: 450px;
+    margin: auto;
+    margin-left: 65px;
+    display: flex;
+    flex-direction: column;
+}
+.f-section{
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+    
+}
+.f-section p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size: 20px;
+    color: rgb(235, 180, 2, 0.884);
+    margin: auto;
+    margin-left: 50px;
+
+}
+.f-section input{
+    width: 600px;
+    height: 40px;
+    border-radius: 20px;
+    border-style: none;
+    margin: auto;
+    margin-top: 10px;
+    font-size: 30px;
+    box-shadow: 0px 0px 43px 30px rgba(0,0,0,0.1);
+    background-color: rgb(255, 255, 255);
+    padding-left: 10px;
+    padding-right: 10px;
+    color: rgb(49, 49, 49);
+}
+.f-section input:hover{
+    background-color: rgb(255, 255, 255);
+}
+
+table{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.m-table th{
+    width: 33%;
+    height: 150px;
+    background: rgb(33,255,0);
+    background: linear-gradient(24deg, rgba(33,255,0,1) 0%, rgba(36,170,0,1) 100%);
+    font-size: 30px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-width: 2px;
+    border-style: solid;
+  }
+  .lft{
+    border-top-left-radius: 20px;
+  }
+  .rgt{
+    border-top-right-radius: 20px;
+  }
+  .m-table td{
+    height: 150px;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-width: 2px;
+    border-style: solid;
+    text-align: center;
+    }
+  .n{
+    border-color: greenyellow;
+    width: 30%;    
+}
+.d{
+    border-color: white;
+    width: 10%;
+}
+.m-table td button{
+    width: 130px;
+    height: 50px;
+    background-color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    color: rgb(150, 10, 10);
+    border-color: rgb(150, 10, 10);
+    border-width: 2px;
+    border-radius: 20px;
+    line-height: 10px;
+    margin-left: 20px;
+    border-style: solid;
+    box-shadow: 0px 0px 43px 30px rgba(0,0,0,0.1);
+}
+.m-table td button:hover{
+    background-color: rgb(150, 10, 10);
+    color: antiquewhite;
+    border-color: antiquewhite;
+    transition: .2s;
+}    
+.cadastro{
+    color:rgb(255, 153, 0) ;
+    font-family: fantasy;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 40px;
+
+}
+.borda{
+   margin-top: 60px;
+   margin-left: 345px;
+}
+.btnlogin{
+    width: 200px;
+    height: 50px;
+    background: rgb(37, 1, 61);
+    background: linear-gradient(24deg, rgb(235, 180, 2, 0.884) 0%, rgb(235, 180, 2, 0.884) 100%);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    border-radius: 30px;
+    line-height: 40px;
+    border-style: none;
+    margin: auto;
+    align-items: center;
+    margin-top: 50px;
+    
+}
+.btnlogin:hover{
+    background: rgb(253, 245, 125);
+    background: linear-gradient(24deg, rgb(253, 245, 125) 0%, rgb(255, 153, 0) 100%);
+    transition: .2s;
+}
+#icon{
+    position: absolute;
+    top: 63%;
+    right: 54%;
+    transform: translateY(-50%);
+    background: url(image/olho.png);
+    background-size: cover;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+#icon.hide{
+    background: url(image/ale.png);
+    background-size: cover;
+}
+.btnadm{
+    width: 200px;
+    height: 50px;
+    background: rgb(37, 1, 61);
+    background: linear-gradient(24deg, rgb(235, 180, 2, 0.884) 0%, rgb(235, 180, 2, 0.884) 100%);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    border-radius: 30px;
+    line-height: 40px;
+    border-style: none;
+    margin: auto;
+    align-items: center;
+    margin-top:630px;
+    margin-left: -450px;
+    
+}
+.btnadm:hover{
+    background: rgb(253, 245, 125);
+    background: linear-gradient(24deg, rgb(253, 245, 125) 0%, rgb(255, 153, 0) 100%);
+}
